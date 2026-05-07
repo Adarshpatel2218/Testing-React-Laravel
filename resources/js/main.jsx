@@ -8,6 +8,7 @@ import Men from "./pages/Men";
 import Women from "./pages/Women";
 import Kids from "./pages/Kids";
 import About from "./components/About";
+import Aboutus from "./pages/Aboutus";
 import ProductDetails from "./components/ProductDetails";
 import SearchResults from "./components/SearchResults";
 import Cart from "./pages/Cart";

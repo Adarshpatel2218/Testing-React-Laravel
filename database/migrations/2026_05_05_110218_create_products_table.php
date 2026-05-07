@@ -21,7 +21,6 @@ return new class extends Migration
             $table->integer('discount')->nullable();
             $table->string('category');
             $table->timestamps();
-            
             $table->index('category');
             $table->index('rating');
         });
